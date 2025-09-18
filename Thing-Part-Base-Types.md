@@ -1,4 +1,4 @@
-# Thing Part Base Types Enum
+# Enum
 - Cube = 1,
 - Pyramid = 2,
 - Sphere = 3,
@@ -248,3 +248,8 @@
 - Dodecahedron = 249,
 - Icosidodecahedron = 250,
 - Octahedron = 251
+
+# Ranges
+- 18 to 23: Text
+- 90 to 143: Text
+- 207 to 246: Quad
