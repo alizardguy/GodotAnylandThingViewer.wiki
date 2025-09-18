@@ -250,6 +250,9 @@
 - Octahedron = 251
 
 # Ranges
+## Text
 - 18 to 23: Text
 - 90 to 143: Text
+## Shapes
+- 26 to 31: QuarterPipe
 - 207 to 246: Quad
