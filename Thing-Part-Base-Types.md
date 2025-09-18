@@ -1,3 +1,4 @@
+# Thing Part Base Types Enum
 - Cube = 1,
 - Pyramid = 2,
 - Sphere = 3,
